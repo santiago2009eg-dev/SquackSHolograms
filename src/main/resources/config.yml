@@ -1,0 +1,25 @@
+# ===== SquackSHolograms =====
+
+# Escala por defecto de los hologramas de texto nuevos (1 = tamano normal del texto)
+default-scale: 10.0
+
+# Escala por defecto de los items / cabezas que se anaden a un holograma (1 = 1 bloque)
+default-item-scale: 3.0
+
+# Distancia de render por defecto. Se multiplica x64 bloques (16 = 1024 bloques)
+default-view-range: 16.0
+
+# Mantiene cargado el chunk del holograma para que SIEMPRE exista aunque no haya nadie cerca
+keep-chunks-loaded: true
+
+# Cada cuantos ticks se lanzan las particulas (20 ticks = 1 segundo)
+particle-interval-ticks: 5
+
+# Cada cuantos ticks se actualiza el movimiento (1-59). Menos = mas fluido, mas coste
+movement-interval-ticks: 2
+
+# Las particulas siguen al holograma cuando se mueve
+particles-follow-movement: true
+
+# Maximo de particulas por efecto y por lanzamiento (evita lag)
+max-particles-per-effect: 300

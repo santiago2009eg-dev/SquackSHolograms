@@ -1,0 +1,17 @@
+name: SquackSHolograms
+version: ${project.version}
+main: com.squacks.holograms.SquackSHolograms
+api-version: '1.20'
+author: SquackS
+authors: [SquackS]
+description: Hologramas gigantes con particulas, items y cabezas de jugador, visibles desde muy lejos.
+commands:
+  sqh:
+    description: Comando principal de SquackSHolograms
+    usage: /sqh help
+    aliases: [holo, sholo, squackholograms]
+    permission: squackholograms.admin
+permissions:
+  squackholograms.admin:
+    description: Permite gestionar los hologramas
+    default: op
